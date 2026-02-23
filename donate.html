@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate a Pet</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Donate a Pet</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="pets.html">Available Pets</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+    <section class="donate-form">
+        <h2>Enter Pet Details</h2>
+        <form action="donate.php" method="POST" enctype="multipart/form-data">
+            <label>Pet Name:</label>
+            <input type="text" name="name" required>
+            <label>Breed:</label>
+            <input type="text" name="breed" required>
+            <label>Age:</label>
+            <input type="number" name="age" required>
+            <label>Image:</label>
+            <input type="file" name="image" accept="image/*" required>
+            <button type="submit" class="btn">Submit</button>
+        </form>
+    </section>
+</body>
+</html>
